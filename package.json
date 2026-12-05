@@ -1,0 +1,12 @@
+{
+  "name": "youtube-smart-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.7.2"
+  }
+}
